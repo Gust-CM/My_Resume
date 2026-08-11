@@ -3,6 +3,7 @@
  * - React strict mode enabled for cleaner dev diagnostics.
  * - Image optimization enabled with remote patterns reserved for future CMS use.
  * - SWC minification by default in Next 14.
+ * - Experimental features enabled for package import optimization.
  */
 /** @type {import('next').NextConfig} */
 const nextConfig = {
